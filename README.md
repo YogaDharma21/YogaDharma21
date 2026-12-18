@@ -23,4 +23,3 @@
 - [Pocket Check](https://github.com/YogaDharma21/pocket-check)
 - [Sub Keep](https://github.com/YogaDharma21/subkeep)
 - [Memo Flow](https://github.com/YogaDharma21/memoflow)
-- [Day Stitchs](https://github.com/YogaDharma21/daystitchs)
