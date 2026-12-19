@@ -19,7 +19,8 @@
 [![email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogadharmaputra2006@gmail.com)  
 
 ## Work
-- [Focus](https://github.com/YogaDharma21/focus)
-- [Pocket Check](https://github.com/YogaDharma21/pocket-check)
-- [Sub Keep](https://github.com/YogaDharma21/subkeep)
-- [Memo Flow](https://github.com/YogaDharma21/memoflow)
+- [Minimalix](https://github.com/YogaDharma21/minimalix)
+- [MiniFocus](https://github.com/YogaDharma21/focus)
+- [MiniCheck](https://github.com/YogaDharma21/pocket-check)
+- [MiniSub](https://github.com/YogaDharma21/subkeep)
+- [MiniMemo](https://github.com/YogaDharma21/minimemo)
